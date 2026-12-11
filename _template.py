@@ -18,4 +18,5 @@ Pattern:  <e.g. hash map lookup, two pointers from both ends>
 Mistake:  <what went wrong or what I missed first>
 Time:     O(?)
 Space:    O(?)
+Time Taken: <mm:ss per approach>
 """

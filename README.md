@@ -6,7 +6,8 @@ My NeetCode 150 practice in Python.
 
 One folder per topic, one file per problem, e.g. `arrays_hashing/two_sum.py`.
 Copy `_template.py` for each new problem. Every file ends with a short notes
-block: pattern used, mistake made, time and space cost.
+block: pattern used, mistake made, time and space cost, and how long
+each approach took me.
 
 ## Topics
 
