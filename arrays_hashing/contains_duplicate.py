@@ -46,7 +46,7 @@ if __name__ == "__main__":
 NOTES
 Pattern:  Brute force: nested loop; Optimal: Use set as an extra space
 Mistake:  Tried to avoid the extra space and was trying to get to optimal solution by just using a single loop.
-Time:     O(n)
-Space:    O(n)
-Time Taken: Brute Force: 1:5mins; Optimal: 10:30mins
+Time:     Brute Force: O(n²); Optimal: O(n)
+Space:    Brute Force: O(1); Optimal: O(n)
+Time Taken: Brute Force: 1:30 min; Optimal: 10:30 min
 """
