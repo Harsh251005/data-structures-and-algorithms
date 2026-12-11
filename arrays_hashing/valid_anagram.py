@@ -48,8 +48,10 @@ Pattern:  Hash map counting. Return False early if lengths differ. Count each
           per letter. If a letter is missing or its count is already 0, return
           False. Equal lengths + no count going below 0 means every count ends
           at 0, so it's an anagram.
-Mistake:  
-Time:     O(2n)
-Space:    O(1)
-Time Taken: Optimal: 19 mins
+Mistake:  First version only checked whether each letter of t existed in the
+          dict, never that counts ended at exactly 0. So "aab"/"abb" and
+          "ab"/"a" wrongly returned True.
+Time:     O(n) (two passes is still O(n); constants are dropped)
+Space:    O(1) (dict holds at most 26 lowercase letters)
+Time Taken: Optimal: 19:00 min
 """
